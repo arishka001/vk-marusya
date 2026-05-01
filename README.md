@@ -102,7 +102,7 @@ src/
 
 ```bash
 # Клонировать репозиторий
-git clone https://github.com/your-username/vk-marusya.git
+git clone https://github.com/arishka001/vk-marusya.git
 cd vk-marusya
 
 # Установить зависимости
